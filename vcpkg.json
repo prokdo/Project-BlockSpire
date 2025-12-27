@@ -1,0 +1,11 @@
+{
+  "name": "project-blockspire",
+  "version-string": "0.0.1",
+  "dependencies": [
+    "sdl3",
+    "entt",
+    "joltphysics",
+    "luau",
+    "gamenetworkingsockets"
+  ]
+}
